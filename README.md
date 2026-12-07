@@ -4,6 +4,17 @@
 
 > **Live Demo:** [https://lazarusneonlab-tech.github.io/geckolp-solana/](https://lazarusneonlab-tech.github.io/geckolp-solana/)
 
+## Screenshots
+
+### Overview — Live Solana Pools, KPIs & CLMM Range Planner
+![GeckoLP Overview](docs/screenshots/geckolp-overview.png)
+
+### Interactive Payoff Curve & Net PnL Break-Even Scenario Matrix
+![GeckoLP Payoff Curve and Scenarios](docs/screenshots/geckolp-payoff-scenarios.png)
+
+### 30-Day Realized Volatility & Solana Mainnet On-Chain Risk Audit
+![GeckoLP Volatility and On-Chain Risk Audit](docs/screenshots/geckolp-risk-audit.png)
+
 ## Key Features
 
 - **Exact Analytical AMM & CLMM Math (`src/lib/lpMath.ts`)**
