@@ -2,7 +2,8 @@
 
 **GeckoLP** is a math-verified Liquidity Provider (LP) Fee vs. Impermanent Loss (IL) simulator and on-chain risk analyzer built for Solana AMMs (Raydium, Orca Whirlpools, Meteora DLMM, PumpSwap) for the **CoinGecko × Superteam "Long Tail" Hackathon (Trading & Financial Markets track)**.
 
-> **Live Demo:** [https://lazarusneonlab-tech.github.io/geckolp-solana/](https://lazarusneonlab-tech.github.io/geckolp-solana/)
+> **Live Demo:** [https://lazarusneonlab-tech.github.io/geckolp-solana/](https://lazarusneonlab-tech.github.io/geckolp-solana/)  
+> **Demo Video (1:04):** [https://youtu.be/SnXCxKJj1Ic](https://youtu.be/SnXCxKJj1Ic)
 
 ## Screenshots
 
